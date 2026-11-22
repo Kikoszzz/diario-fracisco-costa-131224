@@ -6,3 +6,6 @@
 11/10/26 - 17/10/26: Testes de precisão dos métodos encontrados durante a pesquisa  
 18/10/26 - 24/10/26: Continuação dos testes  
 25/10/26 - 31/10/26: Continuação dos testes e participação em atividade  
+01/11/26 - 07/11/26: Escrita do estado da arte  
+08/11/26 - 14/11/26: Pesquisa e testes de calculo de drift  
+15/11/26 - 21/11/26: Continuação dos testes de drift  
