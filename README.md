@@ -9,3 +9,5 @@
 01/11/26 - 07/11/26: Escrita do estado da arte  
 08/11/26 - 14/11/26: Pesquisa e testes de calculo de drift  
 15/11/26 - 21/11/26: Continuação dos testes de drift  
+22/11/26 - 28/11/26: Continuação dos testes de drift  
+29/11/26 - 05/12/26: Testes de drift e mapa na biblioteca  
