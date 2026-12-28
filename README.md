@@ -11,3 +11,6 @@
 15/11/26 - 21/11/26: Continuação dos testes de drift  
 22/11/26 - 28/11/26: Continuação dos testes de drift  
 29/11/26 - 05/12/26: Testes de drift e mapa na biblioteca  
+06/12/26 - 12/12/26: Testes com o mapa 3d na biblioteca  
+13/12/26 - 19/12/26: Continuação dos testes anteriores na biblioteca  
+20/12/26 - 26/12/26: Nenhum progresso  
